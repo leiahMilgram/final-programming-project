@@ -23,6 +23,10 @@ public class Assignment {
         this.scores = new ArrayList<>();
     }
 
+    /**
+     * calculates the assignment average
+     * @return the average
+     */
     public double calcAssignmentAvg() {
         int sum = 0;
 
@@ -33,6 +37,9 @@ public class Assignment {
         return avg;
     }
 
+    /**
+     * generates a random score
+     */
     public void generateRandomScore() {
         Random random = new Random();
 

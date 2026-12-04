@@ -23,6 +23,11 @@ public class Student {
         MALE, FEMALE
     }
 
+    /**
+     * checks if the course is already registered to a student, if not registers the course
+     * @param course the course
+     * @return true if the course is registered, false if the course is already registered
+     */
     public boolean registerCourse(Course course) {
         if (course == null || registeredCourses.contains(course)) {
             return false;
@@ -37,6 +42,11 @@ public class Student {
         return true;
     }
 
+    /**
+     * removes the course from the students from the courses registered Students
+     * @param course the course
+     * @return true if the course is removed, false if the course was never registered
+     */
     public boolean dropCourse(Course course) {
         if (course == null || !registeredCourses.contains(course)) {
             return false;

@@ -14,6 +14,11 @@ public class Department {
     private String departmentName;
     private static int nextId = 1;
 
+    /**
+     * checks if the department name is valid
+     * @param departmentName the department name
+     * @return true if it valid, false if it is not
+     */
     public static boolean isDepartmentNameValid(String departmentName) {
         if (departmentName == null || departmentName.isEmpty()) {
             return false;
