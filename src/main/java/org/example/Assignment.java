@@ -1,7 +1,13 @@
 package org.example;
 
+import lombok.Getter;
+import lombok.Setter;
+
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
+@Setter
+@Getter
 
 public class Assignment {
     private String assignmentId;
@@ -9,6 +15,13 @@ public class Assignment {
     private double weight;
     private List<Integer> scores;
     private static int nextId = 1;
+
+    public Assignment(String assignmentName, double weight) {
+        this.assignmentId =  String.format("%01d", nextId++);
+        this.assignmentName = assignmentName;
+        this.weight = weight;
+        this.scores = new ArrayList<>();
+    }
 
     public double calcAssignmentAvg() {
         int sum = 0;
