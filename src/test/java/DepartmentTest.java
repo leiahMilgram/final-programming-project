@@ -36,7 +36,7 @@ public class DepartmentTest {
 
     // the constructor
 
-    @Test 
+    @Test
     void departmentConstructor_validName() {
         Department department = new Department("computer science");
 
